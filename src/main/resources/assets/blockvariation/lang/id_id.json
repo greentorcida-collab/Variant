@@ -1,0 +1,19 @@
+{
+  "key.blockvariation.open_menu": "Buka Menu Block Variation",
+  "key.categories.blockvariation": "Block Variation",
+  "gui.blockvariation.title": "Block Variation",
+  "gui.blockvariation.on": "Variasi: AKTIF",
+  "gui.blockvariation.off": "Variasi: MATI",
+  "gui.blockvariation.block1": "Blok 1: %s",
+  "gui.blockvariation.block2": "Blok 2: %s",
+  "gui.blockvariation.from_hand": "Dari tangan",
+  "gui.blockvariation.mode.random": "Mode: Acak",
+  "gui.blockvariation.mode.alternate": "Mode: Selang-seling",
+  "gui.blockvariation.chance": "Peluang Blok 2: %s%%",
+  "gui.blockvariation.done": "Selesai",
+  "gui.blockvariation.hint1": "Pegang Blok 1 lalu bangun: sebagian jadi Blok 2.",
+  "gui.blockvariation.hint2": "Survival: Blok 2 diambil dari inventaris.",
+  "gui.blockvariation.picker.title": "Pilih blok",
+  "gui.blockvariation.search": "Cari...",
+  "gui.blockvariation.back": "Kembali"
+}
