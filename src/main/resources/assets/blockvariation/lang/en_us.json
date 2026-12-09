@@ -1,0 +1,19 @@
+{
+  "key.blockvariation.open_menu": "Open Block Variation Menu",
+  "key.categories.blockvariation": "Block Variation",
+  "gui.blockvariation.title": "Block Variation",
+  "gui.blockvariation.on": "Variation: ON",
+  "gui.blockvariation.off": "Variation: OFF",
+  "gui.blockvariation.block1": "Block 1: %s",
+  "gui.blockvariation.block2": "Block 2: %s",
+  "gui.blockvariation.from_hand": "From hand",
+  "gui.blockvariation.mode.random": "Mode: Random",
+  "gui.blockvariation.mode.alternate": "Mode: Checkerboard",
+  "gui.blockvariation.chance": "Block 2 chance: %s%%",
+  "gui.blockvariation.done": "Done",
+  "gui.blockvariation.hint1": "Hold Block 1 and build: some blocks become Block 2.",
+  "gui.blockvariation.hint2": "Survival: Block 2 is taken from your inventory.",
+  "gui.blockvariation.picker.title": "Choose a block",
+  "gui.blockvariation.search": "Search...",
+  "gui.blockvariation.back": "Back"
+}
